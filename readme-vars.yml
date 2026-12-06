@@ -85,7 +85,7 @@ init_diagram: |
     svc-selkies -> legacy-services
   }
   Base Images: {
-    "baseimage-selkies:alpine324" <- "baseimage-alpine:3.24"
+    "baseimage-selkies:alpine325" <- "baseimage-alpine:3.25"
   }
   "wireshark:latest" <- Base Images
 # changelog
