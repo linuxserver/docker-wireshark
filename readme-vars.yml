@@ -58,8 +58,7 @@ init_diagram: |
     init-os-end -> init-config
     init-selkies-end -> init-config
     init-config -> init-config-end
-    init-crontab-config -> init-config-end
-    init-config -> init-crontab-config
+    init-device-perms -> init-crontab-config
     init-mods-end -> init-custom-files
     init-adduser -> init-device-perms
     base -> init-envfile
@@ -68,6 +67,7 @@ init_diagram: |
     init-mods-package-install -> init-mods-end
     init-mods -> init-mods-package-install
     init-adduser -> init-os-end
+    init-crontab-config -> init-os-end
     init-device-perms -> init-os-end
     init-envfile -> init-os-end
     init-os-end -> init-selkies
